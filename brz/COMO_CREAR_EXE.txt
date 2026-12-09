@@ -1,0 +1,16 @@
+CREAR EL .EXE SIN INSTALAR PYTHON (usando GitHub, gratis)
+
+1. Crea una cuenta en github.com (si no tienes).
+2. Arriba a la derecha: "+" -> "New repository". Nombre: brz  -> Create repository.
+3. En la pagina del repositorio: "uploading an existing file".
+4. Abre la carpeta brz extraida (la que contiene app.py) y arrastra TODO su contenido
+   a la pagina, incluida la carpeta ".github". Pulsa "Commit changes".
+5. Ve a la pestana "Actions". Si pide habilitarlas, aceptalas.
+   Se ejecuta "Build BRZ Game Optimizer" (tarda 3-6 minutos). Si no arranca:
+   clic en el workflow -> "Run workflow".
+6. Cuando salga el check verde, abre la ejecucion y baja a "Artifacts":
+   descarga "BRZGameOptimizer" (zip), extraelo y haz doble clic en BRZGameOptimizer.exe.
+   Windows pedira permisos de administrador: aceptalos.
+
+Nota: SmartScreen puede avisar "Windows protegio su PC" porque el .exe no esta firmado.
+Pulsa "Mas informacion" -> "Ejecutar de todas formas".
